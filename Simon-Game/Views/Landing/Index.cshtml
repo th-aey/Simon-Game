@@ -1,0 +1,34 @@
+﻿@section Styles {
+    <link rel="stylesheet" href="~/css/landing.css" asp-append-version="true" />
+}
+<div class="scanlines"></div>
+
+<div class="container">
+
+    <h1 id="main-title">SIMON</h1>
+
+    <div class="pad-preview">
+        <div class="btn green"></div>
+        <div class="btn red"></div>
+        <div class="btn yellow"></div>
+        <div class="btn blue"></div>
+    </div>
+
+    <a asp-controller="Home" asp-action="Index" class="start-btn blink-text">PRESS START</a>
+
+    <div class="info-panel">
+        <h2>HIGH SCORE</h2>
+        <div class="high-score">042</div>
+    </div>
+
+    <div class="info-panel">
+        <h2>HOW TO PLAY</h2>
+        <p>
+            1. WATCH THE SEQUENCE CAREFULLY.<br><br>
+            2. REPEAT THE PATTERN BY CLICKING THE PADS.<br><br>
+            3. SURVIVE AS LONG AS POSSIBLE.<br><br>
+            4. ONE MISTAKE AND IT'S GAME OVER.
+        </p>
+    </div>
+
+</div>
