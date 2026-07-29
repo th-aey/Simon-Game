@@ -1,0 +1,138 @@
+﻿.scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.2));
+    background-size: 100% 4px;
+    pointer-events: none;
+    z-index: 100;
+}
+
+#main-title {
+    font-size: 4rem;
+    margin: 5% 0 2% 0;
+}
+
+#subtitle {
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 50px;
+}
+
+/* Pad preview layout */
+.pad-preview {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+/* Dimmed state for preview pads */
+.pad-preview .btn {
+        opacity: 0.6;
+        filter: brightness(0.8);
+}
+
+/* Animations */
+@keyframes blink {
+    0%, 49% {
+        opacity: 1;
+    }
+
+    50%, 100% {
+        opacity: 0;
+    }
+}
+
+.blink-text {
+    animation: blink 1s infinite;
+}
+
+@keyframes arcade-flash {
+    0%, 100% {
+        opacity: 0.6;
+        filter: brightness(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        filter: brightness(1.5);
+        box-shadow: 0 0 20px white;
+    }
+}
+
+.green {
+    animation: arcade-flash 2s infinite 0s;
+}
+
+.red {
+    animation: arcade-flash 2s infinite 0.5s;
+}
+
+.yellow {
+    animation: arcade-flash 2s infinite 1s;
+}
+
+.blue {
+    animation: arcade-flash 2s infinite 1.5s;
+}
+
+/* Start button */
+.start-btn {
+    font-size: 1.5rem;
+    color: #011F3F;
+    background-color: #FEF2BF;
+    border: 10px solid black;
+    border-radius: 20%;
+    padding: 20px 40px;
+    margin: 40px 0;
+    cursor: pointer;
+    box-shadow: 5px 5px 0px rgba(0,0,0,0.5);
+    transition: all 0.1s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.start-btn:hover {
+     transform: translate(2px, 2px);
+     box-shadow: 3px 3px 0px rgba(0,0,0,0.5);
+}
+
+.start-btn:active {
+      transform: translate(5px, 5px);
+      box-shadow: none;
+      background-color: #fff;
+}
+
+/* Info panels */
+.info-panel {
+    margin-top: 60px;
+    padding: 20px;
+    border: 4px solid #FEF2BF;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.info-panel p {
+     font-size: 0.8rem;
+     line-height: 1.8;
+     color: white;
+}
+
+.high-score {
+    font-size: 2rem;
+    margin: 20px 0;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    #main-title {
+        font-size: 2.5rem;
+    }
+
+    .start-btn {
+        font-size: 1rem;
+        padding: 15px 30px;
+    }
+}

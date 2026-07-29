@@ -1,0 +1,76 @@
+﻿body {
+    text-align: center;
+    background-color: #011F3F;
+    font-family: 'Press Start 2P', cursive;
+    color: #FEF2BF;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+.container {
+    display: block;
+    margin: auto;
+    width: 80%;
+    max-width: 800px;
+    padding: 20px 0;
+}
+
+
+h1, h2 {
+    color: #FEF2BF;
+    text-shadow: 4px 4px 0px #000; 
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 5% 0 2% 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+
+.btn {
+    margin: 25px;
+    display: inline-block;
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 20%;
+    cursor: pointer;
+}
+
+/* Pad Colors */
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .btn {
+        height: 120px;
+        width: 120px;
+        margin: 15px;
+    }
+}
