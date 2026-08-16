@@ -1,0 +1,43 @@
+@model IReadOnlyList<ScoreEntry>
+@{
+    ViewData["Title"] = "Leaderboard";
+}
+
+<h1 id="level-title" class="board-title">Leaderboard</h1>
+
+<div class="leaderboard">
+    @if (Model.Count == 0)
+    {
+        <p class="empty">No scores yet. Be the first to play!</p>
+    }
+    else
+    {
+        <table class="score-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Player</th>
+                    <th>Level</th>
+                    <th>When (UTC)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{ var rank = 1; }
+                @foreach (var s in Model)
+                {
+                    <tr>
+                        <td>@rank</td>
+                        <td>@s.PlayerName</td>
+                        <td>@s.LevelReached</td>
+                        <td>@s.AchievedAt.ToString("yyyy-MM-dd HH:mm")</td>
+                    </tr>
+                    rank++;
+                }
+            </tbody>
+        </table>
+    }
+</div>
+
+<p class="nav-link-line">
+    <a asp-controller="Home" asp-action="Index">&laquo; Back to Game</a>
+</p>

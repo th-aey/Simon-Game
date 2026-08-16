@@ -87,3 +87,14 @@ function flashButton(color) {
     }, 300);
 }
 
+function submitScore(name, levelReached) {
+    if (!name) {
+        return;
+    }
+    document.ajax({
+        url: "/Scores/Submit",
+        method: "POST",
+        contentType: "application/json",
+        data: JSON.stringify({ playerName: name, levelReached: levelReached })
+    });
+}
