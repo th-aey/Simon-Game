@@ -73,6 +73,10 @@ function checkAnswer(currentLevel) {
             document.querySelector("body").classList.remove("game-over");
         }, 200);
 
+        // Highest level fully completed before the mistake.
+        var levelReached = Math.max(0, level - 1);
+        submitScore(playerName, levelReached);
+
         startOver();
     }
 }
